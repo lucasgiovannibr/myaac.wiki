@@ -11,11 +11,11 @@ Myaac edited by Lucas Giovanni
 * Changing the width of the central box.
 * Button to return to the top of the page.
 
+***
+
 **Revised style pages:**
 * Latest News (50%)
 * News Archive (OK)
-
-***
 
 * Account Management (30%)
 * Create Account (15%)
@@ -23,8 +23,6 @@ Myaac edited by Lucas Giovanni
 * Server Rules (0%)
 * Download Client (OK)
 * Report Bug (0%)
-
-***
 
 * Characters (OK)
 * Who Is Online (0%)
@@ -36,11 +34,7 @@ Myaac edited by Lucas Giovanni
 * Bans (OK)
 * Support List (0%)
 
-***
-
 * Forum (0%)
-
-***
 
 * Creatures (0%)
 * Spells (0%)
@@ -49,8 +43,6 @@ Myaac edited by Lucas Giovanni
 * Gallery (0%)
 * Server Info (0%)
 * Experience Stages (0%)
-
-***
 
 * Current Auctions (0%)
 * Auction History (0%)
