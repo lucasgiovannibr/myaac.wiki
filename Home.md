@@ -14,10 +14,16 @@ Myaac edited by Lucas Giovanni
 ***
 
 **Revised style pages:**
-* Latest News (50%)
+* Latest News (OK)
 * News Archive (OK)
+* Account Management (OK)
+  - Logout
+  - Register Account
+  - Create Character
+  - Change Password
+  - Change Email
+  - Edit Informations
 
-* Account Management (30%)
 * Create Account (15%)
 * Lost Account (15%)
 * Server Rules (0%)
